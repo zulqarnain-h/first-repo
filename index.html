@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Management App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📇 Contact Management App</h1>
+        </header>
+
+        <main>
+            <!-- Add/Edit Contact Form -->
+            <section class="form-section">
+                <h2>Add New Contact</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="firstName">First Name:</label>
+                        <input type="text" id="firstName" placeholder="Enter first name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastName">Last Name:</label>
+                        <input type="text" id="lastName" placeholder="Enter last name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Enter email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" placeholder="Enter phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address:</label>
+                        <textarea id="address" placeholder="Enter address" rows="2"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">City:</label>
+                        <input type="text" id="city" placeholder="Enter city">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Add Contact</button>
+                    <button type="button" class="btn btn-secondary" id="clearBtn" style="display:none;">Clear Edit</button>
+                </form>
+            </section>
+
+            <!-- Search Bar -->
+            <section class="search-section">
+                <input type="text" id="searchBox" placeholder="🔍 Search contacts by name or email...">
+                <select id="sortBy">
+                    <option value="name">Sort by Name</option>
+                    <option value="email">Sort by Email</option>
+                    <option value="added">Recently Added</option>
+                </select>
+            </section>
+
+            <!-- Contacts List -->
+            <section class="contacts-section">
+                <h2>Contacts (<span id="contactCount">0</span>)</h2>
+                <div id="contactsList" class="contacts-list">
+                    <!-- Contacts will be added here by JavaScript -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Contact Management App | Frontend Only</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
